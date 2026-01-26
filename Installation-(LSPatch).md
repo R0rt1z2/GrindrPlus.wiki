@@ -5,7 +5,7 @@
 - No Grindr installed on device
 
 **Process:**
-1. Download & Install the GrindrPlus module APK (check the [downloads](https://github.com/R0rt1z2/GrindrPlus?tab=readme-ov-file#downloads) section of this `README`).
+1. Download & Install the GrindrPlus module APK (check the [downloads](https://github.com/R0rt1z2/GrindrPlus/wiki/Downloads) section of this `Wiki`).
 2. If the Grindr app is installed, uninstall it. **Make sure it's also gone from Secure Folder, Second Space or Private Space**.
 3. Open the new "Grindr Plus" app and click on the "Install" button (bottom left).
 4. Wait for the versions to load (if loading seems stuck, force close app & retry).
