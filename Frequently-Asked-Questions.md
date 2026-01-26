@@ -1,5 +1,3 @@
-##  Frequently Asked Questions
-
 <details>
   <summary>Can I get banned with this?</summary>
 
